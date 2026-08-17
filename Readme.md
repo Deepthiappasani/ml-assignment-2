@@ -33,3 +33,5 @@ The objective of this project is to implement, evaluate, and compare multiple su
 
 ### Overall Winner
 **Logistic Regression** is the overall winner for this dataset, dominating all metrics with an **MCC of 0.9623** and an **AUC of 0.9954**.
+
+Streamlit: `https://ml-assignment-2-nxovvpmfdjwf7wvizdhkbh.streamlit.app`
