@@ -10,7 +10,7 @@ The objective of this project is to implement, evaluate, and compare multiple su
 - **Target Variable**: `target` (0 = Malignant, 1 = Benign)
 
 ## c. GitHub Repository Link
-`https://github.com/<YOUR_GITHUB_USERNAME>/ml-assignment-2`
+`https://github.com/Deepthiappasani/ml-assignment-2`
 
 ## d. Models Used & Comparison Table
 
